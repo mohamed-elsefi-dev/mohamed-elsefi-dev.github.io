@@ -1,69 +1,45 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>محمد الصيفي | مطوّر ويب ومصمم صفحات هبوط</title>
-<meta name="description" content="محمد الصيفي من المنوفية: تصميم وتطوير صفحات هبوط ومواقع بالعربي، أنظمة كاشير ومحتوى. شاهد الأعمال.">
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>معرض المشاريع | Web, Business and Network Projects</title>
+<meta name="description" content="مجموعة مشاريع: صفحات هبوط، أنظمة كاشير، أدوات شبكات ولوحات IT. كل مشروع شغال أونلاين.">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b1020;--bg2:#0f1630;--card:#131b38;--line:rgba(255,255,255,.1);--ink:#eef2ff;--muted:#a5b0cc;--a:#6366f1;--b:#22d3ee}
+:root{--bg:#0b0d14;--card:#131724;--line:#222840;--ink:#f1f3fa;--mut:#9099b3;--ac:#7c83ff;--ac2:#22d3ee}
+a{color:inherit;text-decoration:none}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:'Cairo','Segoe UI',Tahoma,sans-serif;font-size:17px;line-height:1.8;overflow-x:hidden}
-a{color:inherit;text-decoration:none}.wrap{width:min(1100px,100% - 44px);margin-inline:auto}
-header{position:fixed;inset:0 0 auto 0;z-index:20;background:rgba(11,16,32,.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;justify-content:space-between;align-items:center;height:68px}
-.logo{font-weight:800;font-size:21px}.logo b{background:linear-gradient(135deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
-nav ul{display:flex;gap:28px;list-style:none;color:var(--muted);font-weight:600;font-size:15.5px}nav a:hover{color:#fff}
-.btn{display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 28px;border-radius:12px;background:linear-gradient(135deg,var(--a),#8b5cf6);color:#fff;font:700 16.5px 'Cairo';border:0;transition:.4s}
-.btn:hover{transform:translateY(-3px);box-shadow:0 14px 30px -12px rgba(99,102,241,.8)}.btn.o{background:transparent;border:1.5px solid var(--line)}.btn.o:hover{border-color:var(--b);box-shadow:none}
-.hero{min-height:760px;display:flex;align-items:center;padding:110px 0 70px;background:radial-gradient(700px 440px at 85% 20%,rgba(99,102,241,.28),transparent 70%),radial-gradient(600px 400px at 10% 90%,rgba(34,211,238,.14),transparent 70%)}
-.hero .g{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
-.tag{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:3px 16px;font-size:14.5px;color:var(--b);margin-bottom:18px}
-.tag i{width:8px;height:8px;border-radius:50%;background:#4ade80}
-h1{font-size:clamp(38px,6vw,64px);line-height:1.25;font-weight:800;margin-bottom:16px}h1 em{font-style:normal;background:linear-gradient(135deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--muted);font-size:19px;max-width:520px;margin-bottom:28px}.cta{display:flex;gap:14px;flex-wrap:wrap}
-.code{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;font:500 14px/1.9 ui-monospace,Menlo,Consolas,monospace;direction:ltr;text-align:left;color:#c7d2fe;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
-.code .d{display:flex;gap:6px;margin-bottom:12px}.code .d i{width:10px;height:10px;border-radius:50%;background:#475569}
-.k{color:#c084fc}.s{color:#67e8f9}.c{color:#64748b}
-section{padding:90px 0}.sub{background:var(--bg2)}
-.eb{color:var(--b);font-weight:700;font-size:15px}h2{font-size:clamp(28px,4vw,38px);font-weight:800;margin:4px 0 36px}
-.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;transition:.5s;display:flex;flex-direction:column;gap:6px}
-.card:hover{transform:translateY(-6px);border-color:rgba(99,102,241,.6)}
-.card h3{font-size:19px}.card p{color:var(--muted);font-size:15.5px}
-.thumb{height:130px;border-radius:14px;margin-bottom:10px;display:grid;place-items:center;font-weight:800;font-size:22px;border:1px solid var(--line)}
-.t1{background:linear-gradient(135deg,#3a2616,#1b130d);color:#e9cf9c}.t2{background:linear-gradient(135deg,#1d4ed8,#60a5fa);color:#fff}.t3{background:linear-gradient(135deg,#7f1d1d,#e4452f);color:#fff}.t4{background:linear-gradient(135deg,#0e7fd6,#14b8a6);color:#fff}
-.chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.chips span{font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:0 10px}
-.card .go{margin-top:auto;color:var(--b);font-weight:700;font-size:15px}
-.skills{display:flex;flex-wrap:wrap;gap:10px}.skills span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 20px;font-weight:600}
-.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.proc div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}.proc b{color:var(--b);font-size:28px;display:block;line-height:1.2}
-.proc p{color:var(--muted);font-size:15px}
-.cta2{background:linear-gradient(135deg,rgba(99,102,241,.25),rgba(34,211,238,.12));border:1px solid var(--line);border-radius:26px;padding:50px 28px;text-align:center}
-.cta2 p{color:var(--muted);margin:6px 0 22px}
-footer{text-align:center;color:var(--muted);font-size:13.5px;padding:26px;border-top:1px solid var(--line)}
-@media(max-width:860px){nav ul{display:none}.hero .g,.g3,.proc{grid-template-columns:1fr}.code{display:none}section{padding:64px 0}.hero{min-height:auto;padding-top:100px}}
-</style></head>
-<body>
-<header><div class="wrap nav"><a class="logo" href="#">محمد <b>الصيفي</b></a><nav><ul><li><a href="#work">الأعمال</a></li><li><a href="#skills">المهارات</a></li><li><a href="#process">طريقة الشغل</a></li></ul></nav><a class="btn" style="height:42px;padding:0 20px;font-size:15px" href="https://github.com/mohamed-elsefi-dev">GitHub</a></div></header>
-<section class="hero"><div class="wrap g"><div>
-<span class="tag"><i></i>متاح لمشاريع جديدة · المنوفية، مصر</span>
-<h1>بصمم وببرمج<br><em>صفحات تبيع</em></h1>
-<p>أنا محمد، بعمل صفحات هبوط ومواقع بالعربي بتصميم احترافي وسرعة عالية، وأنظمة كاشير للمحلات. شغلي بيتسلم في أيام مش أسابيع.</p>
-<div class="cta"><a class="btn" href="#work">شوف الأعمال</a><a class="btn o" href="https://github.com/mohamed-elsefi-dev">كل المشاريع على GitHub</a></div></div>
-<div class="code"><div class="d"><i></i><i></i><i></i></div><span class="c">// mohamed.js</span><br><span class="k">const</span> mohamed = {<br>&nbsp;&nbsp;role: <span class="s">"Web developer"</span>,<br>&nbsp;&nbsp;from: <span class="s">"Menoufia, Egypt"</span>,<br>&nbsp;&nbsp;builds: [<span class="s">"landing pages"</span>, <span class="s">"POS apps"</span>],<br>&nbsp;&nbsp;languages: [<span class="s">"ar"</span>, <span class="s">"en"</span>],<br>&nbsp;&nbsp;available: <span class="k">true</span><br>};</div></div></section>
-
-<section id="work" class="sub"><div class="wrap"><span class="eb">الأعمال</span><h2>مشاريع شغالة، مش صور</h2><div class="g3" style="grid-template-columns:repeat(2,1fr)">
-<a class="card" href="https://mohamed-elsefi-dev.github.io/cafe-nasma-landing-page/"><div class="thumb t1">كافيه نسمة</div><h3>صفحة هبوط لكافيه</h3><p>تصميم داكن وذهبي، منيو بتبويبات، معرض وآراء وأسئلة شائعة.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JS</span><span>RTL</span></div><span class="go">افتح المشروع ←</span></a>
-<a class="card" href="https://mohamed-elsefi-dev.github.io/mini-pos-demo/"><div class="thumb t2">كاشير بسيط</div><h3>تطبيق نقاط بيع</h3><p>منتجات وسلة وخصم وضريبة وفواتير وتقرير مبيعات بالساعة.</p><div class="chips"><span>Vanilla JS</span><span>localStorage</span><span>SVG charts</span></div><span class="go">افتح المشروع ←</span></a>
-<a class="card" href="https://mohamed-elsefi-dev.github.io/barbershop-booking-landing/"><div class="thumb t3">صالون فيد</div><h3>حجز مواعيد لصالون</h3><p>اختيار خدمة ويوم وميعاد وإرسال الحجز على واتساب.</p><div class="chips"><span>JS</span><span>Booking UI</span><span>WhatsApp</span></div><span class="go">افتح المشروع ←</span></a>
-<a class="card" href="https://mohamed-elsefi-dev.github.io/dental-clinic-landing/"><div class="thumb t4">عيادة سمايل</div><h3>موقع عيادة أسنان</h3><p>خدمات وأطباء وأسئلة شائعة وتصميم نضيف ومريح للعين.</p><div class="chips"><span>HTML</span><span>CSS</span><span>Responsive</span></div><span class="go">افتح المشروع ←</span></a></div>
-<p style="color:var(--muted);font-size:13.5px;margin-top:16px">المشاريع نماذج تصميم بأسماء وبيانات تجريبية.</p></div></section>
-
-<section id="skills"><div class="wrap"><span class="eb">المهارات</span><h2>الأدوات اللي بشتغل بيها</h2><div class="skills"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>تصميم RTL عربي</span><span>Responsive</span><span>GitHub Pages</span><span>تصميم واجهات</span><span>أنظمة كاشير</span><span>SEO أساسي</span></div></div></section>
-
-<section id="process" class="sub"><div class="wrap"><span class="eb">طريقة الشغل</span><h2>من الفكرة للتسليم</h2><div class="proc">
-<div><b>١</b><h3>نتكلم</h3><p>بفهم شغلك وهدفك والجمهور.</p></div><div><b>٢</b><h3>تصميم</h3><p>نموذج أولي توافق عليه قبل التنفيذ.</p></div><div><b>٣</b><h3>تنفيذ</h3><p>كود نضيف وسريع ويشتغل على كل الأجهزة.</p></div><div><b>٤</b><h3>تسليم ودعم</h3><p>تسليم ونشر ومتابعة بعد التسليم.</p></div></div>
-<div class="cta2" style="margin-top:50px"><h2 style="margin:0">عندك مشروع؟</h2><p>كلمني على المنصة اللي تفضلها وهرد عليك بسرعة.</p><a class="btn" href="https://github.com/mohamed-elsefi-dev">شوف الشغل على GitHub</a></div></div></section>
-<footer>© محمد الصيفي · المنوفية، مصر</footer>
-</body></html>
+body{background:radial-gradient(800px 460px at 85% -5%,rgba(124,131,255,.2),transparent 70%),radial-gradient(600px 400px at 0% 100%,rgba(34,211,238,.1),transparent 70%),var(--bg);background-attachment:fixed;color:var(--ink);font:17px/1.8 Cairo,system-ui,sans-serif}
+.wrap{width:min(1120px,100% - 40px);margin:auto}
+header{padding:70px 0 34px}
+.tag{display:inline-block;color:var(--ac2);border:1px solid #1b4a5a;background:#0b2230;border-radius:999px;padding:2px 16px;font-size:14px;font-weight:700;margin-bottom:16px}
+h1{font-size:clamp(34px,5.5vw,58px);font-weight:800;line-height:1.3}h1 em{font-style:normal;background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{color:var(--mut);max-width:560px;margin-top:10px;font-size:18px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:30px 0 24px}.tabs button{cursor:pointer;font:700 15px Cairo;color:var(--mut);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 20px;transition:.4s}.tabs button.on,.tabs button:hover{color:#fff;border-color:var(--ac)}.tabs button.on{background:#1b2040}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-bottom:70px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .6s,border-color .6s,box-shadow .6s}
+.card:hover{transform:translateY(-6px);border-color:#3b4270;box-shadow:0 26px 44px -28px rgba(124,131,255,.6)}
+.th{height:170px;display:grid;place-items:center;font-weight:800;font-size:24px;letter-spacing:.3px}
+.card div.b{padding:18px 22px 22px}.card h3{font-size:19px}.card p{color:var(--mut);font-size:15px;margin-top:2px}.card small{display:inline-block;margin-top:10px;color:var(--ac2);font-weight:700;font-size:13.5px}
+.t1{background:linear-gradient(135deg,#2a1c10,#6b4620);color:#f3d9a8}
+.t2{background:linear-gradient(135deg,#0b2a22,#12856a);color:#d6fff3}
+.t3{background:linear-gradient(135deg,#171a20,#3b3f4a);color:#fff}
+.t4{background:linear-gradient(135deg,#d8efff,#b7f2e8);color:#0b4a75}
+.t5{background:linear-gradient(135deg,#1a0d02,#ff6a1a);color:#fff}
+.t6{background:linear-gradient(135deg,#06141f,#0e5f7a);color:#c9f6ff;font-family:monospace}
+.t7{background:linear-gradient(135deg,#0a1018,#1e3a8a);color:#c9f6ff;font-family:monospace}
+footer{text-align:center;color:#5d6685;font-size:13.5px;padding:0 0 36px}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:600px){.grid{grid-template-columns:1fr}header{padding-top:46px}}
+</style></head><body>
+<div class="wrap"><header><span class="tag">Portfolio</span><h1>مشاريع <em>ويب وأعمال وشبكات</em></h1><p>صفحات هبوط، أنظمة نقاط بيع، وأدوات ولوحات للشبكات وIT. كل مشروع شغال أونلاين، اضغط وجرّب.</p>
+<div class="tabs" id="tabs"><button class="on" data-f="all">الكل</button><button data-f="web">صفحات ويب</button><button data-f="biz">أنظمة</button><button data-f="net">شبكات وIT</button></div></header>
+<div class="grid" id="g">
+<a class="card" data-c="web" href="https://mohamed-elsefi-dev.github.io/cafe-nasma-landing-page/"><div class="th t1">كافيه نسمة</div><div class="b"><h3>صفحة هبوط لكافيه</h3><p>تصميم داكن وذهبي، منيو بتبويبات، معرض وآراء وأسئلة شائعة.</p><small>HTML · CSS · JS</small></div></a>
+<a class="card" data-c="biz" href="https://mohamed-elsefi-dev.github.io/mini-pos-demo/"><div class="th t2">Mini POS</div><div class="b"><h3>نقاط بيع للمحلات</h3><p>منتجات وسلة وخصم وضريبة وفواتير وتقرير مبيعات.</p><small>JavaScript</small></div></a>
+<a class="card" data-c="web" href="https://mohamed-elsefi-dev.github.io/barbershop-booking-landing/"><div class="th t3">صالون فيد</div><div class="b"><h3>حجز مواعيد لصالون</h3><p>اختيار خدمة ويوم وميعاد وإرسال الحجز على واتساب.</p><small>HTML · CSS · JS</small></div></a>
+<a class="card" data-c="web" href="https://mohamed-elsefi-dev.github.io/dental-clinic-landing/"><div class="th t4">عيادة سمايل</div><div class="b"><h3>موقع عيادة أسنان</h3><p>خدمات وأطباء وأسئلة شائعة وتصميم نضيف ومريح.</p><small>HTML · CSS</small></div></a>
+<a class="card" data-c="web" href="https://mohamed-elsefi-dev.github.io/forge-gym-landing-page/"><div class="th t5">FORGE.GYM</div><div class="b"><h3>صفحة هبوط لجيم</h3><p>اشتراكات وجدول حصص ومدربين بتصميم داكن وبرتقالي.</p><small>HTML · CSS</small></div></a>
+<a class="card" data-c="net" href="https://mohamed-elsefi-dev.github.io/netops-dashboard-demo/"><div class="th t6">NetOps Console</div><div class="b"><h3>لوحة مراقبة شبكة</h3><p>مؤشرات، رسم ترافيك مباشر، حالة الأجهزة والتنبيهات (بيانات تجريبية).</p><small>JavaScript · SVG</small></div></a>
+<a class="card" data-c="net" href="https://mohamed-elsefi-dev.github.io/subnet-calculator/"><div class="th t7">192.168.10.0/24</div><div class="b"><h3>حاسبة Subnet لـ IPv4</h3><p>نطاق الشبكة والبرودكاست والماسك والعرض الثنائي وتقسيم الشبكة.</p><small>JavaScript</small></div></a>
+</div><footer>المشاريع نماذج بأسماء وبيانات تجريبية</footer></div>
+<script>
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');const f=b.dataset.f;document.querySelectorAll('#g .card').forEach(c=>c.style.display=(f==='all'||c.dataset.c===f)?'':'none')});
+</script></body></html>
